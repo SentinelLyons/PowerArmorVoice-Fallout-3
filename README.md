@@ -10,7 +10,7 @@ power armor helmets Fallout 4's voice filter. MIT license (see LICENSE).
 ## Release Build
 For users who do not wish to compile this plugin, you may download it over at Nexus Mods: 
 
-[Fallout 4 Power Armor Voices (FOSE)](https://www.nexusmods.com/fallout3/mods/27891).
+[Fallout 4 Power Armor Voices (FOSE)](https://www.nexusmods.com/fallout3/mods/27891)
 
 ## Install
 Put `PowerArmorVoice.dll` and `PowerArmorVoice.ini` in `Data\FOSE\Plugins`.
